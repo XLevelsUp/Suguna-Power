@@ -27,15 +27,49 @@ export function LeadFormBody() {
     handleSubmit,
     formState: { errors, isSubmitting, isSubmitSuccessful },
     reset,
-  } = useForm<LeadFormData>();
+  } = useForm<LeadFormData>({
+    mode: "onChange",
+  });
 
   const onSubmit = (data: LeadFormData) => {
+    // Format phone number nicely (e.g. +91 98765 43210) for Sheet and WhatsApp
+    const cleanPhone = data.phone.replace(/[\s-()]/g, "");
+    let formattedPhone = data.phone;
+    if (/^[6-9]\d{9}$/.test(cleanPhone)) {
+      formattedPhone = `+91 ${cleanPhone.slice(0, 5)} ${cleanPhone.slice(5)}`;
+    } else if (/^(?:91|0)?[6-9]\d{9}$/.test(cleanPhone)) {
+      const coreNumber = cleanPhone.slice(-10);
+      formattedPhone = `+91 ${coreNumber.slice(0, 5)} ${coreNumber.slice(5)}`;
+    } else if (/^\+91[6-9]\d{9}$/.test(cleanPhone)) {
+      const coreNumber = cleanPhone.slice(-10);
+      formattedPhone = `+91 ${coreNumber.slice(0, 5)} ${coreNumber.slice(5)}`;
+    }
+
+    const payload = {
+      ...data,
+      phone: formattedPhone,
+    };
+
+    // Save to Google Sheets if Web App URL is configured
+    if (SITE.googleSheetsWebAppUrl) {
+      fetch(SITE.googleSheetsWebAppUrl, {
+        method: "POST",
+        mode: "no-cors",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(payload),
+      }).catch((err) => {
+        console.error("Google Sheets save error:", err);
+      });
+    }
+
     const msg = `Hello Suguna Power!
 
-Name: ${data.name}
-Phone: ${data.phone}
-Requirement: ${data.requirement}
-${data.message ? `Details: ${data.message}` : ""}
+Name: ${payload.name}
+Phone: ${payload.phone}
+Requirement: ${payload.requirement}
+${payload.message ? `Details: ${payload.message}` : ""}
 
 Please share a quote.`;
 
@@ -51,7 +85,7 @@ Please share a quote.`;
         </div>
         <h3 className="text-white font-bold text-xl mb-2">Opening WhatsApp!</h3>
         <p className="text-brand-gray text-sm">
-          Your details are pre-filled. Just hit send and we'll get back to you within 30 minutes.
+          Your details are pre-filled. Just hit send and we&apos;ll get back to you within 30 minutes.
         </p>
       </div>
     );
@@ -89,6 +123,7 @@ Please share a quote.`;
           type="tel"
           placeholder="e.g. 9876543210"
           autoComplete="tel"
+          maxLength={17}
           className={[
             "w-full bg-brand-black border rounded-xl px-4 py-3 text-white placeholder-brand-gray/50 text-sm",
             "focus:outline-none focus:ring-2 focus:ring-brand-yellow/40 focus:border-brand-yellow transition-colors duration-200",
@@ -96,7 +131,11 @@ Please share a quote.`;
           ].join(" ")}
           {...register("phone", {
             required: "Phone number is required",
-            pattern: { value: /^[6-9]\d{9}$/, message: "Enter a valid 10-digit mobile number" },
+            validate: (value) => {
+              const clean = value.replace(/[\s-()]/g, "");
+              const isValid = /^(?:\+91|91|0)?[6-9]\d{9}$/.test(clean);
+              return isValid || "Enter a valid 10-digit mobile number";
+            },
           })}
         />
         {errors.phone && <p className="mt-1 text-red-400 text-xs">{errors.phone.message}</p>}
@@ -165,11 +204,11 @@ export function LeadCaptureForm() {
           </p>
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4 leading-tight">
             Tell Us What You Need.{" "}
-            <span className="text-gradient">We'll Handle The Rest.</span>
+            <span className="text-gradient">We&apos;ll Handle The Rest.</span>
           </h2>
           <p className="text-brand-gray text-base leading-relaxed mb-8">
-            Fill in your details and we'll send you a quote via WhatsApp within 30 minutes.
-            No spam, no calls you didn't ask for.
+            Fill in your details and we&apos;ll send you a quote via WhatsApp within 30 minutes.
+            No spam, no calls you didn&apos;t ask for.
           </p>
 
           {/* Quick contact */}

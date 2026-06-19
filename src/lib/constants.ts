@@ -15,6 +15,7 @@ export const SITE = {
     pincode: "641018",
     full: "51, Cr. Nanjappa Road, Srikanth Extension, Coimbatore – 641018, Tamil Nadu",
   },
+  googleSheetsWebAppUrl: process.env.NEXT_PUBLIC_GOOGLE_SHEETS_WEB_APP_URL || "",
 };
 
 export const NAV_LINKS = [
