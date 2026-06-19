@@ -109,11 +109,17 @@ export function Footer() {
 
         {/* Bottom Bar */}
         <div className="mt-12 pt-6 border-t border-brand-black-border flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="text-brand-gray text-xs">
-            © {currentYear} Suguna Power. All rights reserved.
-          </p>
-          <p className="text-brand-gray text-xs">
-            51, Cr. Nanjappa Road, Srikanth Extension, Coimbatore 641018
+          <div className="flex flex-col gap-1 text-center sm:text-left">
+            <p className="text-brand-gray text-xs">
+              © {currentYear} Suguna Power. All rights reserved.
+            </p>
+            <p className="text-brand-gray text-xs">
+              51, Cr. Nanjappa Road, Srikanth Extension, Coimbatore 641018
+            </p>
+          </div>
+          <p className="text-brand-gray text-xs flex items-center gap-1.5">
+            Built with <span className="text-red-500 animate-pulse">❤️</span> by{" "}
+            <span className="text-brand-yellow font-semibold">XLevelsUp</span>
           </p>
         </div>
       </div>

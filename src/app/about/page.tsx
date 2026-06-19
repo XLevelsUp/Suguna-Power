@@ -11,14 +11,19 @@ import { SITE, STATS, WHATSAPP_URL } from "@/lib/constants";
 import { FAQ } from "@/components/sections/FAQ";
 
 export const metadata: Metadata = {
-  title: "About Us",
+  title: "About Suguna Power | Trusted Generator Dealer Coimbatore Since 2014",
   description:
-    "Suguna Power — Coimbatore's trusted generator dealer since 2014. 500+ units sold, 10+ years of service, expert guidance and transparent pricing for home and industrial generators.",
+    "Suguna Power is Coimbatore's most trusted generator dealer since 2014 — 500+ generators sold, 10+ years of service. Authorized dealer for petrol, silent, industrial & welding generators. Transparent pricing, free load assessment, expert guidance.",
   keywords: [
-    "Suguna Power about",
+    "Suguna Power",
     "generator dealer Coimbatore",
     "authorized generator dealer Tamil Nadu",
     "best generator company Coimbatore",
+    "trusted generator dealer Coimbatore",
+    "generator dealer since 2014",
+    "petrol generator dealer Coimbatore",
+    "silent generator dealer Coimbatore",
+    "industrial generator dealer Tamil Nadu",
   ],
 };
 
@@ -99,8 +104,8 @@ export default function AboutPage() {
               Our Story
             </p>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-5">
-              Coimbatore's Generator{" "}
-              <span className="text-gradient">Specialists Since 2014</span>
+              Coimbatore's Trusted{" "}
+              <span className="text-gradient">Generator Dealer Since 2014</span>
             </h1>
             <p className="text-brand-gray text-lg leading-relaxed max-w-2xl">
               Suguna Power was built on a simple belief: people deserve honest advice and reliable

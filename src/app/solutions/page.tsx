@@ -9,15 +9,21 @@ import { Badge } from "@/components/ui/Badge";
 import { WHATSAPP_URL, SITE } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "Power Solutions",
+  title: "Generator Solutions for Home & Industry | Coimbatore — Suguna Power",
   description:
-    "Tailored generator setups for Coimbatore homes, retail stores, fabrication units, and construction sites. Find the perfect kVA rating and backup configuration.",
+    "Find the right generator for your Coimbatore home, shop, or factory. Silent home generators (1.3–7.5 kVA), industrial three-phase generators (13.5–16 kVA), and site welding generators. Free load assessment. Suguna Power — Tamil Nadu's trusted dealer.",
   keywords: [
     "home generator Coimbatore",
-    "silent generator residential",
+    "silent generator residential Coimbatore",
+    "generator for home use Tamil Nadu",
+    "generator for home use Coimbatore",
     "industrial generator Tamil Nadu",
-    "welding generator rental alternative",
+    "three phase generator Coimbatore",
+    "three phase generator price",
+    "welding generator price",
     "commercial power backup Coimbatore",
+    "portable generator Coimbatore",
+    "generator load assessment Coimbatore",
   ],
 };
 
@@ -123,12 +129,13 @@ export default function SolutionsPage() {
             What We Solve
           </p>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4">
-            Power Solutions for{" "}
+            Generator Solutions for{" "}
             <span className="text-gradient">Every Requirement</span>
           </h1>
           <p className="text-brand-gray text-lg leading-relaxed max-w-2xl">
-            From low-noise backup systems for Coimbatore homes to rugged welding generators for 
-            out-of-grid project sites, we match the right tech to your power needs.
+            Home backup, retail shops, three-phase industrial power, or site welding generators
+            — Suguna Power matches the right generator to your load in Coimbatore and Tamil Nadu.
+            Get a free load assessment before you buy.
           </p>
         </div>
       </div>

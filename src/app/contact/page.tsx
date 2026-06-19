@@ -5,14 +5,18 @@ import { FAQ } from "@/components/sections/FAQ";
 import { SectionWrapper } from "@/components/ui/SectionWrapper";
 
 export const metadata: Metadata = {
-  title: "Contact Us",
+  title: "Buy Generator in Coimbatore | Contact Suguna Power",
   description:
-    "Get in touch with Suguna Power. WhatsApp quotes, free generator recommendation, showroom in Coimbatore. Call +91 73587 12123.",
+    "Contact Suguna Power to buy a generator in Coimbatore. Get the best generator price, free quote on WhatsApp, or visit our showroom at Cr. Nanjappa Road. Petrol, silent, industrial & welding generators. Call +91 73587 12123.",
   keywords: [
-    "generator dealer Coimbatore contact",
     "buy generator Coimbatore",
+    "generator price quote Coimbatore",
+    "generator dealer Coimbatore contact",
     "Suguna Power contact",
+    "generator showroom Coimbatore",
     "generator quote Coimbatore",
+    "order generator Coimbatore",
+    "generator price enquiry Coimbatore",
   ],
 };
 
@@ -43,12 +47,12 @@ export default function ContactPage() {
             Get In Touch
           </p>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4">
-            Talk to a{" "}
-            <span className="text-gradient">Generator Expert</span>
+            Buy Generator in{" "}
+            <span className="text-gradient">Coimbatore</span>
           </h1>
           <p className="text-brand-gray text-lg leading-relaxed max-w-2xl">
-            Whether you know exactly what you need or need guidance choosing the right
-            generator — we're here. WhatsApp us for the fastest response.
+            Get the best generator price in Coimbatore. WhatsApp us for an instant quote, call our
+            expert, or visit our showroom on Cr. Nanjappa Road. We respond within 30 minutes.
           </p>
         </div>
       </div>

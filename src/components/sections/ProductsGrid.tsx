@@ -43,7 +43,18 @@ function ProductImagePlaceholder({ categoryId }: { categoryId: string }) {
 function ProductCard({ product }: { product: Product }) {
   const cat = PRODUCT_CATEGORIES.find((c) => c.id === product.categoryId);
 
-  const whatsappMsg = `Hi Suguna Power! I'm interested in the ${product.model} (${product.kva} ${product.type}). Please share the price and availability.`;
+  const whatsappMsg = `Hi Suguna Power! I'm interested in the ${product.model} (${product.specs.ratedOutput} rated, ${product.type}). Please share the price and availability.`;
+
+  const specRows = [
+    { label: "Rated Output", value: product.specs.ratedOutput },
+    { label: "Max Output", value: product.specs.maxOutput },
+    { label: "Voltage", value: product.specs.voltage },
+    { label: "Starting", value: product.specs.startingType },
+    { label: "Displacement", value: product.specs.displacement },
+    { label: "Fuel Tank", value: product.specs.fuelCapacity },
+    { label: "Oil Capacity", value: product.specs.oilCapacity },
+    { label: "Weight", value: product.specs.weight },
+  ].filter((r) => r.value && r.value !== "—");
 
   return (
     <div className="group bg-brand-black-card border border-brand-black-border rounded-2xl overflow-hidden flex flex-col transition-all duration-300 hover:border-brand-yellow/40 hover:-translate-y-1">
@@ -66,17 +77,38 @@ function ProductCard({ product }: { product: Product }) {
           {product.model}
         </h3>
 
-        {/* kVA + Phase */}
+        {/* Rated output + Phase */}
         <div className="flex flex-wrap gap-2 mb-4">
           <span className="flex items-center gap-1 text-brand-yellow text-sm font-semibold">
             <Zap className="w-3.5 h-3.5" />
-            {product.kva}
+            {product.specs.ratedOutput}
           </span>
           <span className="text-brand-black-border">|</span>
           <span className="text-brand-gray text-sm">{product.phase}</span>
         </div>
 
-        {/* Features */}
+        {/* Spec Table */}
+        <div className="mb-4 rounded-xl border border-brand-black-border overflow-hidden">
+          <table className="w-full text-xs">
+            <tbody>
+              {specRows.map((row, i) => (
+                <tr
+                  key={row.label}
+                  className={i % 2 === 0 ? "bg-brand-black/60" : "bg-brand-black-card"}
+                >
+                  <td className="px-3 py-1.5 text-brand-gray/70 font-medium whitespace-nowrap w-[45%]">
+                    {row.label}
+                  </td>
+                  <td className="px-3 py-1.5 text-white font-semibold">
+                    {row.value}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        {/* Key features */}
         <ul className="space-y-1.5 mb-5 flex-1">
           {product.features.map((f) => (
             <li key={f} className="flex items-center gap-2 text-brand-gray text-xs">

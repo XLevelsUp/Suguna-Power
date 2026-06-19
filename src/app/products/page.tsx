@@ -3,18 +3,28 @@ import { ProductsGrid } from "@/components/sections/ProductsGrid";
 import { PRODUCTS, PRODUCT_CATEGORIES } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "Generator Products",
+  title: "Generator Price in Coimbatore | All Models — Suguna Power",
   description:
-    "Browse Suguna Power's full generator range — petrol open type (1.3–10 kVA), silent inverter, industrial heavy-duty (13.5–16 kVA), premium ATS series, and welding generators. Coimbatore dealer.",
+    "Check generator price in Coimbatore at Suguna Power. Petrol generators (1.3–10 kVA), silent inverter generators, industrial 3-phase heavy-duty (13.5–16 kVA), premium ATS series & welding generators. Genuine products. WhatsApp for best price today.",
   keywords: [
+    "generator price in Coimbatore",
+    "generator set price in Coimbatore",
+    "petrol generator price Coimbatore",
     "petrol generator Coimbatore",
     "silent generator Coimbatore",
-    "industrial generator Tamil Nadu",
-    "welding generator Coimbatore",
-    "generator dealer Coimbatore",
-    "1300 EX generator",
+    "silent generator price",
+    "3 kva generator price",
+    "5 kva generator price",
+    "7.5 kva generator price",
+    "10 kva generator price",
+    "industrial generator price Tamil Nadu",
+    "three phase generator Coimbatore",
+    "welding generator price",
+    "portable generator Coimbatore",
+    "1300 EX generator price",
     "7500 ISE silent generator",
     "16000 ECDG industrial generator",
+    "generator dealer Coimbatore",
   ],
 };
 
@@ -40,11 +50,14 @@ export default function ProductsPage() {
               Our Product Range
             </p>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4">
-              {PRODUCTS.length} Generator Models.{" "}
-              <span className="text-gradient">5 Categories.</span>
+              Generator Price in Coimbatore{" "}
+              <span className="text-gradient">— {PRODUCTS.length} Models.</span>
             </h1>
             <p className="text-brand-gray text-lg leading-relaxed max-w-2xl">
-              From compact 1.3 kVA home generators to 16 kVA industrial heavy-duty machines — explore our complete range and enquire directly on WhatsApp for pricing.
+              Browse Suguna Power's complete generator range — petrol open generators, ultra-silent inverter generators,
+              industrial single &amp; three-phase heavy-duty machines, premium ATS series, and welding generators.
+              From compact 1.3 kVA home generators to 16 kVA industrial units. WhatsApp us for the
+              latest generator price in Coimbatore and transparent quotes.
             </p>
 
             {/* Category pills */}

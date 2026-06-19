@@ -3,9 +3,9 @@ import { Button } from "@/components/ui/Button";
 import { SITE, WHATSAPP_URL } from "@/lib/constants";
 
 const TRUST_BULLETS = [
-  "16 generator models in stock",
-  "10+ years in Coimbatore",
-  "Free site assessment",
+  "Best generator price in Coimbatore",
+  "16 models — petrol, silent & industrial",
+  "Free site load assessment",
 ];
 
 export function Hero() {
@@ -34,22 +34,23 @@ export function Hero() {
           <div className="inline-flex items-center gap-2 bg-brand-yellow/10 border border-brand-yellow/30 rounded-full px-4 py-1.5 mb-8">
             <span className="w-2 h-2 rounded-full bg-brand-yellow animate-pulse" />
             <span className="text-brand-yellow text-xs font-semibold uppercase tracking-widest">
-              Coimbatore's Trusted Generator Dealer
+              #1 Generator Dealer in Coimbatore
             </span>
           </div>
 
           {/* Headline */}
           <h1 className="text-4xl sm:text-5xl lg:text-7xl font-bold text-white leading-tight tracking-tight mb-6">
-            Power Never{" "}
+            Generator Price{" "}
             <br />
-            <span className="text-gradient">Stops Here.</span>
+            <span className="text-gradient">in Coimbatore.</span>
           </h1>
 
           {/* Subtext */}
           <p className="text-brand-gray text-lg sm:text-xl leading-relaxed max-w-2xl mb-8">
-            Coimbatore's trusted generator dealer — petrol open, silent inverter, industrial
-            heavy-duty, premium ATS, and welding generators. From 1.3 kVA to 16 kVA.
-            Get the right generator at the right price, with after-sales support you can count on.
+            Coimbatore's #1 generator dealer — petrol open generators, silent inverter generators,
+            industrial heavy-duty (single &amp; three-phase), premium ATS series, and welding generators.
+            From 1.3 kVA to 16 kVA. Transparent generator prices, genuine products, and after-sales
+            support from Coimbatore's most trusted name since 2014.
           </p>
 
           {/* Trust bullets */}
@@ -65,13 +66,13 @@ export function Hero() {
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4">
             <Button
-              href={WHATSAPP_URL("Hi! I'd like a free home assessment for a power solution.")}
+              href={WHATSAPP_URL("Hi! I'd like to know the generator price and get a free quote.")}
               variant="primary"
               size="lg"
               external
             >
               <MessageCircle className="w-5 h-5" />
-              Get Free Quote on WhatsApp
+              Get Generator Price on WhatsApp
             </Button>
             <Button
               href={`tel:${SITE.phone}`}
