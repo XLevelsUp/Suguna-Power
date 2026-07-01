@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useRef } from "react";
 import {
   Fuel,
   Factory,
@@ -204,6 +204,23 @@ function CategoryHeader({ category, count }: { category: ProductCategory; count:
 // ─── Main Grid Component ──────────────────────────────────────
 export function ProductsGrid() {
   const [activeCategory, setActiveCategory] = useState<string>("all");
+  const productsRef = useRef<HTMLDivElement>(null);
+
+  // Scroll to the products grid, accounting for the sticky tab bar + navbar
+  const scrollToProducts = () => {
+    if (!productsRef.current) return;
+    const offset = productsRef.current.getBoundingClientRect().top + window.scrollY - 130;
+    window.scrollTo({ top: offset, behavior: "smooth" });
+  };
+
+  const handleFilterClick = (categoryId: string) => {
+    setActiveCategory(categoryId);
+    // Only scroll if the user is already scrolled past the tab bar
+    if (window.scrollY > 200) {
+      // Small timeout lets React re-render the new products before we scroll
+      setTimeout(scrollToProducts, 50);
+    }
+  };
 
   const filteredProducts =
     activeCategory === "all"
@@ -223,7 +240,7 @@ export function ProductsGrid() {
           <div className="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-hide">
             {/* All tab */}
             <button
-              onClick={() => setActiveCategory("all")}
+              onClick={() => handleFilterClick("all")}
               className={[
                 "flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-medium whitespace-nowrap transition-all duration-200 cursor-pointer border flex-shrink-0",
                 activeCategory === "all"
@@ -254,7 +271,7 @@ export function ProductsGrid() {
                   category={cat}
                   active={activeCategory === cat.id}
                   count={count}
-                  onClick={() => setActiveCategory(cat.id)}
+                  onClick={() => handleFilterClick(cat.id)}
                 />
               );
             })}
@@ -263,7 +280,7 @@ export function ProductsGrid() {
       </div>
 
       {/* ── Products Content ── */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div ref={productsRef} className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         {/* Single category view */}
         {activeCategoryData && (
           <div>

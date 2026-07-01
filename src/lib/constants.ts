@@ -1,8 +1,8 @@
 export const SITE = {
   name: "Suguna Power",
-  tagline: "Best Generator Price in Coimbatore | Petrol, Silent & Industrial Generators",
+  tagline: "Generator Manufacturer & Dealer in Coimbatore | Petrol, Silent & Industrial Generators Across Tamil Nadu",
   description:
-    "Suguna Power — Coimbatore's #1 generator dealer. Best generator price in Coimbatore for petrol generators, silent inverter generators, industrial heavy-duty (3-phase), premium ATS series & welding generators. 500+ units sold. Free site assessment.",
+    "Suguna Power — Generator manufacturer & authorized dealer in Coimbatore, Tamil Nadu. Best generator price across Tamil Nadu for petrol generators, silent inverter generators, industrial heavy-duty (3-phase), premium ATS series & welding generators. Serving all of Tamil Nadu. 500+ units sold. Free site assessment.",
   url: "https://sugunapower.in",
   phone: "7358712123",
   phoneFormatted: "+91 73587 12123",

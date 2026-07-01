@@ -27,12 +27,16 @@ export const metadata: Metadata = {
   },
   description: SITE.description,
   keywords: [
-    // Priority 1 — SPO targets
+    // Priority 1 — Manufacturer + SPO targets
+    "generator manufacturer in Coimbatore",
+    "generator manufacturer Tamil Nadu",
+    "generator manufacturer in Tamil Nadu",
     "generator price in Coimbatore",
     "generator Coimbatore",
     "generator set price in Coimbatore",
     "generator Coimbatore price",
     // Priority 2 — Product cluster
+    "petrol generator manufacturer Coimbatore",
     "petrol generator price",
     "petrol generator Coimbatore",
     "silent generator Coimbatore",
@@ -43,7 +47,13 @@ export const metadata: Metadata = {
     "welding generator price",
     "industrial generator Tamil Nadu",
     "three phase generator Coimbatore",
-    // Priority 3 — General / Competitor keywords
+    // Priority 3 — Tamil Nadu state-wide
+    "generator price in Tamil Nadu",
+    "generator dealer Tamil Nadu",
+    "generator manufacturer Tamil Nadu",
+    "best generator company Tamil Nadu",
+    "generator supplier Tamil Nadu",
+    // Priority 4 — General / Competitor keywords
     "portable generator",
     "petrol generator",
     "diesel generator Coimbatore",
@@ -56,6 +66,7 @@ export const metadata: Metadata = {
     "generator for home use Coimbatore",
     "home generator Tamil Nadu",
     "silent generator residential Coimbatore",
+    "generator price Tamil Nadu",
     "Suguna Power",
   ],
   authors: [{ name: SITE.name }],

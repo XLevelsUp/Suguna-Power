@@ -8,15 +8,19 @@ import { ProductCTA } from "@/components/sections/ProductCTA";
 import { LeadCaptureForm } from "@/components/sections/LeadCaptureForm";
 
 export const metadata: Metadata = {
-  title: "Generator Price in Coimbatore | Best Generator Dealer",
+  title: "Generator Manufacturer & Dealer in Coimbatore | Suguna Power Tamil Nadu",
   description:
-    "Suguna Power — Coimbatore's best generator dealer. Genuine generator price in Coimbatore for petrol generators (1.3–10 kVA), silent inverter generators, industrial 3-phase generators (13.5–16 kVA), premium ATS series & welding generators. 500+ sold. Free assessment. Call +91 73587 12123.",
+    "Suguna Power — Generator manufacturer & dealer in Coimbatore, Tamil Nadu. Best generator price in Coimbatore & across Tamil Nadu for petrol generators (1.3–10 kVA), silent inverter generators, industrial 3-phase generators (13.5–16 kVA), premium ATS series & welding generators. 500+ sold. Free assessment. Call +91 73587 12123.",
   keywords: [
+    "generator manufacturer in Coimbatore",
+    "generator manufacturer Tamil Nadu",
     "generator price in Coimbatore",
     "generator Coimbatore",
     "generator Coimbatore price",
     "generator set price in Coimbatore",
+    "generator price in Tamil Nadu",
     "petrol generator price",
+    "petrol generator manufacturer Coimbatore",
     "petrol generator Coimbatore",
     "silent generator Coimbatore",
     "3 kva generator price",
@@ -24,6 +28,8 @@ export const metadata: Metadata = {
     "7.5 kva generator price",
     "buy generator Coimbatore",
     "generator dealer Coimbatore",
+    "generator dealer Tamil Nadu",
+    "best generator company Tamil Nadu",
     "Suguna Power",
   ],
 };

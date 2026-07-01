@@ -11,19 +11,23 @@ import { SITE, STATS, WHATSAPP_URL } from "@/lib/constants";
 import { FAQ } from "@/components/sections/FAQ";
 
 export const metadata: Metadata = {
-  title: "About Suguna Power | Trusted Generator Dealer Coimbatore Since 2014",
+  title: "About Suguna Power | Generator Manufacturer & Dealer in Coimbatore, Tamil Nadu",
   description:
-    "Suguna Power is Coimbatore's most trusted generator dealer since 2014 — 500+ generators sold, 10+ years of service. Authorized dealer for petrol, silent, industrial & welding generators. Transparent pricing, free load assessment, expert guidance.",
+    "Suguna Power is a generator manufacturer & Coimbatore's most trusted generator dealer since 2014 — 500+ generators sold across Tamil Nadu, 10+ years of service. Transparent pricing, free load assessment, expert guidance. Serving all of Tamil Nadu.",
   keywords: [
     "Suguna Power",
+    "generator manufacturer Coimbatore",
+    "generator manufacturer Tamil Nadu",
     "generator dealer Coimbatore",
     "authorized generator dealer Tamil Nadu",
     "best generator company Coimbatore",
+    "best generator company Tamil Nadu",
     "trusted generator dealer Coimbatore",
     "generator dealer since 2014",
     "petrol generator dealer Coimbatore",
     "silent generator dealer Coimbatore",
     "industrial generator dealer Tamil Nadu",
+    "generator supplier Tamil Nadu",
   ],
 };
 
@@ -69,11 +73,11 @@ const WHY_US = [
 
 // ─── Milestones ───────────────────────────────────────────────
 const MILESTONES = [
-  { year: "2014", event: "Founded in Coimbatore with a focus on residential generators" },
-  { year: "2016", event: "Expanded to industrial and three-phase generator range" },
-  { year: "2019", event: "Launched the Silent Inverter series — first dealer in Coimbatore" },
+  { year: "2014", event: "Founded in Coimbatore as a generator manufacturer & dealership, focusing on residential generators" },
+  { year: "2016", event: "Expanded to industrial and three-phase generator range across Tamil Nadu" },
+  { year: "2019", event: "Launched the Silent Inverter series — first manufacturer-dealer in Coimbatore" },
   { year: "2022", event: "Introduced the Premium ATS Series with automatic transfer switch" },
-  { year: "2024", event: "Crossed 500+ generator installations across Coimbatore and Tamil Nadu" },
+  { year: "2024", event: "Crossed 500+ generator installations across Coimbatore and all of Tamil Nadu" },
 ];
 
 // ─── Brand Values ─────────────────────────────────────────────
@@ -104,11 +108,11 @@ export default function AboutPage() {
               Our Story
             </p>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-5">
-              Coimbatore's Trusted{" "}
-              <span className="text-gradient">Generator Dealer Since 2014</span>
+              Coimbatore's Generator Manufacturer{" "}
+              <span className="text-gradient">&amp; Trusted Dealer Since 2014</span>
             </h1>
             <p className="text-brand-gray text-lg leading-relaxed max-w-2xl">
-              Suguna Power was built on a simple belief: people deserve honest advice and reliable
+              Suguna Power was built on a simple belief: people across Tamil Nadu deserve honest advice and reliable
               generators at fair prices — without the pressure tactics or technical jargon.
             </p>
           </div>
@@ -152,15 +156,15 @@ export default function AboutPage() {
             </h2>
             <div className="space-y-4 text-brand-gray text-base leading-relaxed">
               <p>
-                Suguna Power started in 2014 as a small generator dealership in Coimbatore with one
-                mission: help homeowners, contractors, and business owners get reliable power backup
+                Suguna Power started in 2014 as a generator manufacturer &amp; dealership in Coimbatore with one
+                mission: help homeowners, contractors, and business owners across Tamil Nadu get reliable power backup
                 without overpaying or getting misled.
               </p>
               <p>
                 Over 10 years, we've grown to carry one of the most comprehensive generator ranges
                 in Tamil Nadu — from compact 1.3 kVA petrol generators for small homes to 16 kVA
                 industrial machines for commercial premises. Every model we stock has been chosen
-                for quality, serviceability, and value.
+                for quality, serviceability, and value. We supply and deliver across all of Tamil Nadu.
               </p>
               <p>
                 What hasn't changed since day one is our approach: we listen to your load

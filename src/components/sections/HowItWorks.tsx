@@ -14,10 +14,10 @@ export function HowItWorks() {
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
         {/* Connector line (desktop) */}
-        <div className="hidden md:block absolute top-12 left-[calc(16.67%+1rem)] right-[calc(16.67%+1rem)] h-px bg-gradient-to-r from-brand-yellow/20 via-brand-yellow/60 to-brand-yellow/20" />
+        <div className="hidden md:block absolute top-8 left-[calc(16.67%+1rem)] right-[calc(16.67%+1rem)] h-px bg-gradient-to-r from-brand-yellow/20 via-brand-yellow/60 to-brand-yellow/20" />
 
         {HOW_IT_WORKS.map((step, index) => (
-          <div key={step.step} className="relative flex flex-col items-center text-center md:items-start md:text-left">
+          <div key={step.step} className="relative flex flex-col items-center text-center">
             {/* Step number circle */}
             <div className="relative z-10 w-16 h-16 rounded-2xl bg-brand-yellow flex items-center justify-center mb-6 shadow-button">
               <span className="font-heading font-bold text-xl text-brand-black">{step.step}</span>

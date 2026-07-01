@@ -38,7 +38,7 @@ export function Navbar() {
               <div className="w-8 h-8 bg-brand-yellow rounded-lg flex items-center justify-center flex-shrink-0 transition-transform duration-200 group-hover:scale-110">
                 <Zap className="w-5 h-5 text-brand-black" strokeWidth={2.5} />
               </div>
-              <span className="font-heading font-bold text-xl text-white tracking-tight">
+              <span className="font-heading font-bold text-xl text-white tracking-widest uppercase">
                 Suguna{" "}
                 <span className="text-brand-yellow">Power</span>
               </span>

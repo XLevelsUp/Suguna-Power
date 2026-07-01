@@ -3,7 +3,8 @@ import { Button } from "@/components/ui/Button";
 import { SITE, WHATSAPP_URL } from "@/lib/constants";
 
 const TRUST_BULLETS = [
-  "Best generator price in Coimbatore",
+  "Generator manufacturer & dealer in Coimbatore",
+  "Supplying across Tamil Nadu",
   "16 models — petrol, silent & industrial",
   "Free site load assessment",
 ];
@@ -34,23 +35,23 @@ export function Hero() {
           <div className="inline-flex items-center gap-2 bg-brand-yellow/10 border border-brand-yellow/30 rounded-full px-4 py-1.5 mb-8">
             <span className="w-2 h-2 rounded-full bg-brand-yellow animate-pulse" />
             <span className="text-brand-yellow text-xs font-semibold uppercase tracking-widest">
-              #1 Generator Dealer in Coimbatore
+              Generator Manufacturer &amp; Dealer in Coimbatore
             </span>
           </div>
 
           {/* Headline */}
           <h1 className="text-4xl sm:text-5xl lg:text-7xl font-bold text-white leading-tight tracking-tight mb-6">
-            Generator Price{" "}
+            Generator Manufacturer{" "}
             <br />
             <span className="text-gradient">in Coimbatore.</span>
           </h1>
 
           {/* Subtext */}
           <p className="text-brand-gray text-lg sm:text-xl leading-relaxed max-w-2xl mb-8">
-            Coimbatore's #1 generator dealer — petrol open generators, silent inverter generators,
-            industrial heavy-duty (single &amp; three-phase), premium ATS series, and welding generators.
+            Generator manufacturer &amp; dealer based in Coimbatore — supplying petrol open generators, silent inverter generators,
+            industrial heavy-duty (single &amp; three-phase), premium ATS series, and welding generators across Tamil Nadu.
             From 1.3 kVA to 16 kVA. Transparent generator prices, genuine products, and after-sales
-            support from Coimbatore's most trusted name since 2014.
+            support from Tamil Nadu's most trusted name since 2014.
           </p>
 
           {/* Trust bullets */}

@@ -119,7 +119,14 @@ export function Footer() {
           </div>
           <p className="text-brand-gray text-xs flex items-center gap-1.5">
             Built with <span className="text-red-500 animate-pulse">❤️</span> by{" "}
-            <span className="text-brand-yellow font-semibold">XLevelsUp</span>
+            <a
+              href="https://www.xlevelsup.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-brand-yellow font-semibold hover:text-brand-yellow-light transition-colors duration-200"
+            >
+              XLevelsUp
+            </a>
           </p>
         </div>
       </div>
